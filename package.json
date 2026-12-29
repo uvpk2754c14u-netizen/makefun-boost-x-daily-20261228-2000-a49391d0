@@ -1,0 +1,7 @@
+{
+  "name": "boost-x-daily-20261228-2000",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.ts",
+  "dependencies": {}
+}
